@@ -1,0 +1,52 @@
+@charset "UTF-8";
+.change-password-form {
+    display: none;
+    margin-top: 1rem;
+}
+
+.change-password-form input {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.change-password-form button {
+    margin: 0.5rem 0.5rem 0 0;
+}
+
+.account-section h1{
+	margin-bottom:15px;
+}
+
+.account-section h1{
+	margin-bottom:15px;
+}
+
+.password-change p{
+	margin-bottom:5px;
+}
+
+.logout-btn{
+	margin-bottom:34px;
+}
+
+
+
+@media (max-width: 1024px){
+    
+}
+
+@media (max-width: 768px){
+    
+}
+
+@media (max-width: 425px){
+    
+
+}
+
+@media (max-width: 375px){
+    
+} 

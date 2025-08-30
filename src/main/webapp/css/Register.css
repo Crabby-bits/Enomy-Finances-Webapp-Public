@@ -1,0 +1,127 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.register-form-section{
+    padding: 2rem 0;	
+    background-image: url(../assets/Loginbg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.register-container{
+    background-color: #fff;
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 3px 5px rgba(0,0,0,1);
+}
+
+.heading-text{
+    color: black;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.register-form input,
+.register-form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.name-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.name-container label {
+    flex: 1;
+}
+
+.name-container input {
+    width: 100%;
+    padding-left: 5px;
+}
+
+.password-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.password-container input {
+    width: 100%;
+    padding-left: 5px;
+}
+
+.repassword-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.repassword-container input {
+    width: 100%;
+    padding-left: 5px;
+}
+
+.email-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.email-container input {
+    width: 100%;
+    padding-left: 5px;	
+}
+
+.register-button {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.register-button:hover {
+    background-color: darkgreen;
+}
+
+.hyperlink-btn {
+    text-decoration: none; 
+    position: relative; 
+}
+
+.normal-text{
+	margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+
+}

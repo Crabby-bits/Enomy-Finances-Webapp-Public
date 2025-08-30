@@ -1,0 +1,305 @@
+@charset "UTF-8";
+.alternate{
+    color:white;
+}
+
+.highlight{
+    color:rgb(255, 147, 147);
+}
+
+.background-section{
+    position: relative;
+    background-image: url(../assets/EnomyBanner.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wecometext{
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.CTA-background{
+	position: relative;
+    background-image: url(../assets/CTABanner.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.CTA-text{
+    color: black;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-right:7rem;
+}
+
+.CTA-btn{
+    display: inline-block;
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 2rem;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 8rem;
+}
+
+.CTA-btn:hover{
+    background-color: darkgreen;
+}
+
+.CTA-btn:hover:active{
+    background-color: #008000;
+}
+
+.separator{
+	background-color: black;
+	height: 1px;
+}
+
+.Aboutus-container{
+	margin-top: 10vh;
+	margin-bottom: 10vh;	
+}
+
+.Aboutus-image{
+	background-image: url(../assets/ENLogo.png);
+	background-position: center;
+	background-size: contain;
+	background-repeat: no-repeat;
+	width: 50%;
+    height: 40vh;
+    
+}
+
+.Aboutus-part{
+	width: 50%;
+	margin-left:10vh;
+	margin-right: 10vh;
+}
+
+.services-section {
+    padding: 2rem 0;
+    background-color: #f8f9fa;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 5vh;
+}
+
+.services {
+    text-align: center;
+    width: 200px;
+    margin-left:10vh;
+	margin-right:10vh;
+}
+
+.services img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.services p {
+    margin-top: 0.5rem;
+    font-weight: bold;
+    color: black;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 0.1rem;
+    color: red;
+    margin-bottom: 2vh;
+}
+
+.services-button {
+    display: inline-block;
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.services-button:hover{
+    background-color: darkgreen;
+}
+
+.services-button:hover:active{
+    background-color: #008000;
+}
+
+.investment-section {
+    padding: 2rem 0;		
+    background: linear-gradient(to bottom, #f8f9fa, #0cc115, #248cfe);
+    border-bottom: 10px;
+}
+
+
+.investment-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    row-gap: 2rem;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+.investment {
+    position: relative;
+    padding: 20px 10px 10px;
+    text-align: center;
+    border: 5px;
+    width: 350px;
+    background: linear-gradient(to bottom, #4ddaff, #2438fe, #2438fe);
+    border-radius: 10px;
+}	
+
+.investment .content {
+    background: #f3fcff;
+    padding: 10px 10px 30px 10px;
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+}
+
+.investment.content p{
+    margin: 0;
+}
+
+.investment::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    background: linear-gradient(to bottom, white, #248cfe);
+    z-index: -1;
+    border-radius: 10px;
+}	
+
+.normaltext{
+	margin-top: 3vh;
+    font-size: medium;
+    font-weight:500;
+}
+
+.investname-box{
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f3fcff;
+    color: black;
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    border: 1px solid black;
+    width: 40vh;
+    height: 7vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.investments-button {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.investments-button:hover{
+    background-color: darkblue;
+}
+
+.investments-button:hover:active{
+    background-color: #0000a0;
+}
+
+.join-section{
+    position: relative;
+    background-image: url(../assets/JoinBanner.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 1024px){
+    
+}
+
+@media (max-width: 768px){
+    
+}
+
+@media (max-width: 425px){
+    
+
+}
+
+@media (max-width: 375px){
+    
+} 

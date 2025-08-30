@@ -1,0 +1,14 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btn-container{
+	margin-bottom:10px;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+
+}

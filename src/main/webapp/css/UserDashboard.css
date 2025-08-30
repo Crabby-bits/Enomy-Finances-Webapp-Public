@@ -1,0 +1,191 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dashboard-container{
+	margin: 30px;
+}
+
+.tab{
+	border-style: none;
+	background-color: white;
+	padding: 5px;
+}
+.active{
+	border-top-style: solid;
+	border-left-style: solid;
+	border-right-style: solid;
+	border-bottom-style: none;
+	background-color: #ededed;
+}
+
+.hidden {
+    display: none;
+}
+
+
+.empty-content-section{
+	border-style: solid;
+	padding: 15px;
+	background-color: #ededed;
+	height: 80vh;
+}
+.content-section{
+	border-style: solid;
+	padding: 15px;
+	background-color: #ededed;
+}
+
+.investment-box-sum{
+	border-style: solid;
+	background-color: white;
+	margin-bottom:10px;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Adds spacing between buttons */
+}
+
+.p-xlarge{
+	font-size: x-large;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Adds spacing between buttons */
+}
+
+.inv-btn-container{
+	 margin-top:15px;
+	 gap: 10px;
+}
+
+.btn-action, .delete-link {
+    flex-grow: 1; /* Makes all buttons stretch equally */
+    text-align: center; /* Centers text */
+    padding: 5px;
+    width: 100%; /* Ensures all buttons fill the same width */
+    max-width: 250px; /* Optional: set max-width */
+    
+}
+
+.delete-link{
+	color: #9d9d9d;
+}
+
+.closed-btn{
+	background-color: #004080;
+    color: white;
+    text-decoration-line: none;
+}
+
+.selection-part{
+	margin-bottom: 10px;
+    border-bottom-style: dashed;
+    padding-bottom: 10px;
+}
+
+.center{
+	text-align: center;
+}
+
+.bar-chart-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 300px; /* Chart height */
+    width: 900px; /* Chart width */
+    border-bottom: 2px solid black;
+    margin: auto;
+    position: relative;
+}
+
+.bar1 {
+    width: 60px;
+    background: linear-gradient(to top, #0064d1, #248cfe);
+    text-align: center;
+    color: white;
+    padding-top: 5px;
+    font-weight: bold;
+}
+
+.bar2 {
+    width: 60px;
+    background: linear-gradient(to top, #248cfe, #0cc115);
+    text-align: center;
+    color: white;
+    padding-top: 5px;
+    font-weight: bold;
+}
+
+.bar3 {
+    width: 60px;
+   	background: linear-gradient(to top, #009507, #0cc115);
+    text-align: center;
+    color: white;
+    padding-top: 5px;
+    font-weight: bold;
+}
+
+.chart-info{
+	display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    width: 900px; /* Chart width */
+    margin: auto;
+    position: relative;
+    text-align: center;
+}
+
+.profit-table {
+    overflow-x: auto;
+    margin-top:10px;
+    border-top-style: dotted;
+    padding-top: 10px;
+}
+
+.table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 1rem;
+    background-color: #f9f9f9;
+}
+
+.table th, .table td {
+    border: 1px solid #d3d3d3;
+    padding: 10px;
+    text-align: center;
+}
+
+.table th {
+    background-color: #e0e8f0;
+    font-weight: bold;
+}
+
+.table td {
+    background-color: #ffffff;
+}
+
+.total{
+	font-weight: bold;
+}
+
+.investment-select{
+	width: 50%; 
+}
+
+.around-margin{
+	margin:20px;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+
+}

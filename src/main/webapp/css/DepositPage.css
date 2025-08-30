@@ -1,0 +1,39 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.deposit-section{
+	padding: 25px;
+}
+
+.back-btn{
+	color: gray;
+}
+
+.h2-container{
+	margin-bottom: 10px;
+}
+
+.investment-select{
+	width: 50%;
+}
+
+.amount-withdraw{
+	width: 50%;
+}
+
+.confirm-button{
+	background-color: #004080;
+	border-style: none;
+}
+
+.button-group{
+	margin-bottom: 100px;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+
+}
